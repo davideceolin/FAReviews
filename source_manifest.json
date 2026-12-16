@@ -1,285 +1,134 @@
 {
   "version": "1.1",
-  "status": "partial proposal for review; not the complete release",
+  "status": "local release candidate; crowd task author approval recorded; public distribution review pending",
+  "private_data_revision": "5239ae7e9bcf88b72770b796a1f0f38a772ae9eb",
+  "original_study_revision": "ab04b47b440c5782e9b488202fd35772189ca778",
   "official_source_revision": "6002edefe2fc6712fb1915cf900346610182d43e",
-  "files": [
+  "historical_argumentation_revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+  "private_crowd_source_sha256": {
+    "reviews.csv": "24cf9927df5d35958f041803630462faa832ef79355b8148087afd123847d691",
+    "judgments.csv": "97290199124c0d52409d020c8bbb21ccd5dda6cb2bfed404667af9bb25159cb0",
+    "workers_acl.csv": "2e15c43692a2274aab0ece4c8edd153eca3b703cb9b5b55b8da5350091582060",
+    "workers_questionnaire.csv": "e26530b6a4882e2e13be8cfcc9f8df4a62bdeb0bf674ff1e8da77bfdedc60901",
+    "workers_comments.csv": "b2d5246f52294cc443b34a1e908029b19a12438b4a1f3ce94fff9f7fa8d422c9",
+    "workers_user_agents.csv": "df1ae2421b0f65339fc5e4b7164eb7e4de90041cdc15bd01919c79f547463097",
+    "workers_mturk_data.csv": "db616b26d60bf463f0621c1db5be9994cafcad638b2281839beb873da851d0d8",
+    "workers_mturk_status.csv": "06fc7da739c9400c49ea14c423499b96220a6d75fa72b8b87592f3e09f06ebcc",
+    "judgment_context.csv": "48f0bb804b92b00aab34add4a4785f49861a1f74d369a3c593aa2aabfc3f83a0"
+  },
+  "original_files": [
     {
       "path": "Crowdsourcing Task/dimensions.json",
-      "size_bytes": 7445,
-      "sha256": "a620c88059e549ede208c882d1a9e175535ee756b7a1a8872854e0d9c6f0a7cd"
+      "repository": "Miccighel/MultidimensionalReviewAnalysis",
+      "revision": "ab04b47b440c5782e9b488202fd35772189ca778",
+      "source_path": "resources/dimensions.json",
+      "git_blob": "3e649bc0a1ff5af9bbe421819683368fdc317d34"
     },
     {
       "path": "Crowdsourcing Task/instructions.html",
-      "size_bytes": 4873,
-      "sha256": "5dd7ba369db9024babc43b24f5d28b17c23a2550c783bc1af56d3aa767929a91"
+      "repository": "Miccighel/MultidimensionalReviewAnalysis",
+      "revision": "ab04b47b440c5782e9b488202fd35772189ca778",
+      "source_path": "resources/instructions.html",
+      "git_blob": "f8cff256e3dace26f16ebe5a67ce322db63aa442"
     },
     {
       "path": "Crowdsourcing Task/instructions.json",
-      "size_bytes": 4,
-      "sha256": "5239a7754876b9a70871c45e41f1bd9abbd91ed2de67af926c1cfcc9c9377d51"
+      "repository": "Miccighel/MultidimensionalReviewAnalysis",
+      "revision": "ab04b47b440c5782e9b488202fd35772189ca778",
+      "source_path": "resources/instructions.json",
+      "git_blob": "7dd4387521924cdacfc5aa3714bc73771f0bce85"
     },
     {
       "path": "Crowdsourcing Task/questionnaires.json",
-      "size_bytes": 3312,
-      "sha256": "53fb278fd7400e548bc2c1ae99dd15bbe6cddc9378115d44aaab58db1ec2fca6"
+      "repository": "Miccighel/MultidimensionalReviewAnalysis",
+      "revision": "ab04b47b440c5782e9b488202fd35772189ca778",
+      "source_path": "resources/questionnaires.json",
+      "git_blob": "0460bb3aa377a28a44652c23e74b9706a1cf17d6"
     },
     {
       "path": "Crowdsourcing Task/task.json",
-      "size_bytes": 276,
-      "sha256": "a1b40d360cb5ad79f6c1695503533bf72485abf67b387904aafbe8c15339d7ed"
-    },
-    {
-      "path": "Data/Argumentation/1_prods_mc.pkl",
-      "size_bytes": 53483778,
-      "sha256": "5890ed8f450376d956f59d82e2788d2311353fbe7c1e51b8f928dd7aabb48786"
+      "repository": "Miccighel/MultidimensionalReviewAnalysis",
+      "revision": "ab04b47b440c5782e9b488202fd35772189ca778",
+      "source_path": "resources/task.json",
+      "git_blob": "c1fca1f40b2a0498dbcd91621c8a9a02c20171b8"
     },
     {
       "path": "Data/Argumentation/1_prods.pkl",
-      "size_bytes": 696,
-      "sha256": "00f1f3b8188693e4c70c66db908ddf61e9a553b15596cfa13797effa740a604d"
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "1_prods.pkl",
+      "git_blob": "e5fe865ddd8e1c5d30a666e907ee0c8ebd3bb5c0"
+    },
+    {
+      "path": "Data/Argumentation/1_prods_mc.pkl",
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "1_prods_mc.pkl",
+      "git_blob": "0812a1e75f2ea606d909b6bbf3e5973c4839bdaa"
     },
     {
       "path": "Data/Argumentation/1_reviews.csv",
-      "size_bytes": 510582,
-      "sha256": "d002b36cc224a6cdf1d6fb722067b7033cd6363a2e6a30eda571f18d39b314ae"
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "1_reviews.csv",
+      "git_blob": "1fd8b27130c18025e4cf922a996f584b1f0f85ce"
     },
     {
       "path": "Data/Argumentation/AMAZON_FASHION_5_SMALL.gz",
-      "size_bytes": 287013,
-      "sha256": "5c73b65d0a5cc5dcd905b75a87086c37513ff0d023b02b381e729ab8a9541cb6"
+      "repository": "Miccighel/MultidimensionalReviewAnalysis",
+      "revision": "ab04b47b440c5782e9b488202fd35772189ca778",
+      "source_path": "data/AMAZON_FASHION_5_SMALL.gz",
+      "git_blob": "857f03c6055765b2f44eadcd5aa195c8bb7e96e9"
     },
     {
       "path": "Data/Argumentation/results.pkl",
-      "size_bytes": 642,
-      "sha256": "c871d46fec1cf41cf12e45d5061c84a2bcd846c4be24b396c95e8a98fe2ac0de"
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "results.pkl",
+      "git_blob": "00edc29769ba30343e85e0358038615f6f78ad27"
     },
     {
       "path": "Data/Argumentation/reviews_res.csv",
-      "size_bytes": 1657118,
-      "sha256": "e1d447e34ee3d66dab2b548f85a4b728e145e0aaf427ecffa53c612593e1a019"
-    },
-    {
-      "path": "Data/Explainability/informativeness_counts.csv",
-      "size_bytes": 122,
-      "sha256": "5a0ca69b608cbd3f9fd4e99fa7f4763647764629b88d02cde9436fa99d9d8fd1"
-    },
-    {
-      "path": "Data/review_argumentation_links.csv",
-      "size_bytes": 70165,
-      "sha256": "a6f41da60797b884bffba370814e2de0745f7f69b8b5e9553fef82980c14cf1e"
-    },
-    {
-      "path": "Data/review_product_links.csv",
-      "size_bytes": 61743,
-      "sha256": "513ec642558d8dc9283d2655f6aaa339beb82b366e6a5bdc62c3dd653a668f66"
-    },
-    {
-      "path": "DataFrame/questionnaire_summary.csv",
-      "size_bytes": 3373,
-      "sha256": "fc9a5a04d0cb86696f593a0d835efd09889db02b6bbefc439ef62cc046f44472"
-    },
-    {
-      "path": "Software/__init__py",
-      "size_bytes": 16,
-      "sha256": "6a4000ad50cb47a07dc2516ead0a3eca1093eb2c9a41729fffaf89d6a42231b7"
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "reviews_res.csv",
+      "git_blob": "2744eaa8005a29ac749652c7b85a473dbf2e2aa7"
     },
     {
       "path": "Software/2022/compute_scores2.py",
-      "size_bytes": 4123,
-      "sha256": "8fc5a897366735eb814b6a561ec7bf76871f88865144035175e2e40c5a8d1aa2"
-    },
-    {
-      "path": "Software/2022/graph_creation_3.py",
-      "size_bytes": 11246,
-      "sha256": "e87cba1fa8a22352ed4ec3e8ef9ee7ab21e71169439b600c5998f9682605da57"
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "compute_scores2.py",
+      "git_blob": "fc11165abb2904b40cd79cf893682479108b1af4"
     },
     {
       "path": "Software/2022/graph_creation3.py",
-      "size_bytes": 6745,
-      "sha256": "95fc6c347420f5e771891f8e8599eb125907a47c9769498abd0dc7843d8bbd55"
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "graph_creation3.py",
+      "git_blob": "1168f3b2abdbe60bece50f5a8238d20757756b3a"
+    },
+    {
+      "path": "Software/2022/graph_creation_3.py",
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "graph_creation_3.py",
+      "git_blob": "2cd2d9543d4e2f90989eedb72d6a02b90e2daba5"
     },
     {
       "path": "Software/2022/requirements.txt",
-      "size_bytes": 77,
-      "sha256": "b6845c113316a032842a78673cccfa99345c373599a7201bb1121fce3b50707c"
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "requirements.txt",
+      "git_blob": "95bad5719ac2b27d1722a48075c92de967755fd1"
     },
     {
       "path": "Software/2022/validation.py",
-      "size_bytes": 17579,
-      "sha256": "8cef9725373470e8f19bc94481b5bf98fd573548a7f11748d17fa7e4845879e4"
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "validation.py",
+      "git_blob": "654ad93e7cdd102ad0486d417d7181afaecdbada"
     },
-    {
-      "path": "Software/argue/arg2.pl",
-      "size_bytes": 2183,
-      "sha256": "37caf6d6fac78097226e4691075a8e08e4b4da8e58c63b4f6b6417ca897882ca"
-    },
-    {
-      "path": "Software/argue/argue_json.pl",
-      "size_bytes": 3101,
-      "sha256": "2a1d5a58399618455c3d9d3a073062a6486f51d010a1760f0e9de7816f239982"
-    },
-    {
-      "path": "Software/argue/argue.P",
-      "size_bytes": 1781,
-      "sha256": "37cf3f97ac1b4b7bb713b5de9df7ce1d215aeb3fefa4e5b814e3f78c67b68cc2"
-    },
-    {
-      "path": "Software/argue/argue.pl",
-      "size_bytes": 3753,
-      "sha256": "3fe28669d5af06381812f29571803fcc0339857c1467edd3b65f3983b72c3ec7"
-    },
-    {
-      "path": "Software/argue/argument.pl",
-      "size_bytes": 572,
-      "sha256": "b1d19d1d4bf762413ec65aa993ed704fcdff5979eba42a06d0f65a2d96d7b150"
-    },
-    {
-      "path": "Software/argue/curl-run.sh",
-      "size_bytes": 90,
-      "sha256": "8903afaff3c65292356ea0fd609f10795cdd188d50d851f81bfd95af6b61ccb5"
-    },
-    {
-      "path": "Software/argue/disco.pl",
-      "size_bytes": 793,
-      "sha256": "a7e789a40cc353099661db197306459300d03cd1dcc4b4f149df8da72ccfb169"
-    },
-    {
-      "path": "Software/argue/disco/graph01.json",
-      "size_bytes": 1145,
-      "sha256": "9c4341acb771fc079072faf4c30a36e95110b68280a5e11fe31796432cc1a80c"
-    },
-    {
-      "path": "Software/argue/disco/graph02.json",
-      "size_bytes": 1110,
-      "sha256": "156fa4fcd41c1079bc2fb94de26a27675d2120f2c5e65a6a54969b85ace064f0"
-    },
-    {
-      "path": "Software/argue/disco/graph03.json",
-      "size_bytes": 2131,
-      "sha256": "ac9d470c3f73f613a8d609d6feddf81c3df958508360c8b36216c1c04e099495"
-    },
-    {
-      "path": "Software/argue/disco/graph04.json",
-      "size_bytes": 478,
-      "sha256": "8b4e861c92fe8d491c31abb7fe5bf2d5f6f17c7e2235fd1fa4c26dafa609b5c1"
-    },
-    {
-      "path": "Software/argue/disco/graph05.json",
-      "size_bytes": 539,
-      "sha256": "f4b03b704b79251ad7990d3e7311f21c130c193c57cfdf04e76aa6c4df098783"
-    },
-    {
-      "path": "Software/argue/disco/graph06.json",
-      "size_bytes": 668,
-      "sha256": "38e8215a868ff30afe85e9b2ef12e5f3d6db134189365619009ead8224eb755f"
-    },
-    {
-      "path": "Software/argue/disco/graph07.json",
-      "size_bytes": 729,
-      "sha256": "53d1162fc661f0b481a8e6d4bf2aa8193ff8a298a2caeff5a16d62d8469e1746"
-    },
-    {
-      "path": "Software/argue/disco/graph08.json",
-      "size_bytes": 476,
-      "sha256": "bd74ccc100e6fa5dc5025a7d8b982a78b58977ff5ebcf653483c246d780ef8ac"
-    },
-    {
-      "path": "Software/argue/disco/graph09.json",
-      "size_bytes": 860,
-      "sha256": "b98453f0e96a29af9d7bc68da047376310ab475c24afd36c140dcfd59deee4e5"
-    },
-    {
-      "path": "Software/argue/g01.json",
-      "size_bytes": 872,
-      "sha256": "dc19a5a35df25e2eb6bbcf15682e6e3c1c3150e145cec06ec19ee6fec0101af9"
-    },
-    {
-      "path": "Software/argue/README.md",
-      "size_bytes": 922,
-      "sha256": "03a16ac34851b2135201bf0e824e8b2e1d43bdc501c3e416a68075d9ae92f89b"
-    },
-    {
-      "path": "Software/argue/server.pl",
-      "size_bytes": 374,
-      "sha256": "7872d8b77da81a35f7a0826e90bdaec98d64faabad75ab5a8b58d72c8219cfe8"
-    },
-    {
-      "path": "Software/argue/swish-ask.sh",
-      "size_bytes": 1990,
-      "sha256": "8052d8ca82057ce4f459d8a5248350ce5155097c248fc07019b8a587dcb24e09"
-    },
-    {
-      "path": "Software/argue/test.pl",
-      "size_bytes": 367,
-      "sha256": "bafdc78e7a8a89f84bc6a31ee343ed85c47cf80dd9681806e93110da9ac9ee53"
-    },
-    {
-      "path": "Software/CITATION.cff",
-      "size_bytes": 520,
-      "sha256": "360668db8b6007223d1b754bed9307f4f605a078c382f0543d695324919afe7d"
-    },
-    {
-      "path": "Software/CONTRIBUTING.md",
-      "size_bytes": 3301,
-      "sha256": "d5ba809308e438fe4657d8af352ae7e06cadfa13d4b2da1c00908f0ff1a87fe0"
-    },
-    {
-      "path": "Software/Data_analysis/evaluation.py",
-      "size_bytes": 871,
-      "sha256": "ada1c6d3feb2f88e28808e86454caca36c13a76b1d52d4b778db1c94fa702738"
-    },
-    {
-      "path": "Software/Data_analysis/split_data.py",
-      "size_bytes": 1135,
-      "sha256": "6a1b783b77cc14ae2aa878cc0b2f0ac1c36344a4f87035284d4485029bb2d5b2"
-    },
-    {
-      "path": "Software/Data_analysis/validation.py",
-      "size_bytes": 18244,
-      "sha256": "60dd95127d66ba073e93a829bab8c42cbae04d2b5d997c4f9aba209cce78f286"
-    },
-    {
-      "path": "Software/FAReviews.py",
-      "size_bytes": 7572,
-      "sha256": "999558f57eecff6858f66e4ed007f0828f1f09ba08aff366013ff11d801aace1"
-    },
-    {
-      "path": "Software/LICENSE",
-      "size_bytes": 11359,
-      "sha256": "38fcd5e9b1c63c25c5ca5ca2091dc66002be10ff2c78b0db71b80ef3b0d8335a"
-    },
-    {
-      "path": "Software/README.md",
-      "size_bytes": 5194,
-      "sha256": "cfca242e6828a3ccbb98aeca31fbdd42d092d64cf9834935b720297c45061e57"
-    },
-    {
-      "path": "Software/requirements.txt",
-      "size_bytes": 306,
-      "sha256": "d00fc15971f54d43c3a9e1151d97df53177e28395e295a2703f1d1d18cdee612"
-    },
-    {
-      "path": "Software/tests/test_compute_scores2.py",
-      "size_bytes": 636,
-      "sha256": "98d0ef52a390cc0ac0b48d5f5c84aafc9a1abf5f1814de44ae86992ab540037c"
-    },
-    {
-      "path": "Software/utils/compute_scores.py",
-      "size_bytes": 6179,
-      "sha256": "b6d0d09211db18909f9730937e8dd51ba72172346d9a2461b004c977bf238cd1"
-    },
-    {
-      "path": "Software/utils/graph_creation.py",
-      "size_bytes": 6530,
-      "sha256": "e353022e6ddd5040c8ee866753e338cc31a7f1f78a67f3ade15b97e088f9aaef"
-    },
-    {
-      "path": "Software/utils/graph_solver.py",
-      "size_bytes": 11285,
-      "sha256": "b8cef1192d9d02de15c4d0bc65d126ac9714c00fc7cc0a8d0ebc098e4a72167a"
-    }
-  ],
-  "original_files": [
     {
       "path": "Software/CITATION.cff",
       "repository": "davideceolin/FAReviews",
@@ -524,94 +373,501 @@
       "revision": "6002edefe2fc6712fb1915cf900346610182d43e",
       "source_path": "utils/graph_solver.py",
       "git_blob": "18d298eb26f407a27460f324d13888890211c869"
-    },
-    {
-      "path": "Software/2022/compute_scores2.py",
-      "repository": "davideceolin/FAReviews",
-      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
-      "source_path": "compute_scores2.py",
-      "git_blob": "fc11165abb2904b40cd79cf893682479108b1af4"
-    },
-    {
-      "path": "Software/2022/graph_creation3.py",
-      "repository": "davideceolin/FAReviews",
-      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
-      "source_path": "graph_creation3.py",
-      "git_blob": "1168f3b2abdbe60bece50f5a8238d20757756b3a"
-    },
-    {
-      "path": "Software/2022/graph_creation_3.py",
-      "repository": "davideceolin/FAReviews",
-      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
-      "source_path": "graph_creation_3.py",
-      "git_blob": "2cd2d9543d4e2f90989eedb72d6a02b90e2daba5"
-    },
-    {
-      "path": "Software/2022/requirements.txt",
-      "repository": "davideceolin/FAReviews",
-      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
-      "source_path": "requirements.txt",
-      "git_blob": "95bad5719ac2b27d1722a48075c92de967755fd1"
-    },
-    {
-      "path": "Software/2022/validation.py",
-      "repository": "davideceolin/FAReviews",
-      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
-      "source_path": "validation.py",
-      "git_blob": "654ad93e7cdd102ad0486d417d7181afaecdbada"
-    },
-    {
-      "path": "Data/Argumentation/1_prods.pkl",
-      "repository": "davideceolin/FAReviews",
-      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
-      "source_path": "1_prods.pkl",
-      "git_blob": "e5fe865ddd8e1c5d30a666e907ee0c8ebd3bb5c0"
-    },
-    {
-      "path": "Data/Argumentation/1_prods_mc.pkl",
-      "repository": "davideceolin/FAReviews",
-      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
-      "source_path": "1_prods_mc.pkl",
-      "git_blob": "0812a1e75f2ea606d909b6bbf3e5973c4839bdaa"
-    },
-    {
-      "path": "Data/Argumentation/1_reviews.csv",
-      "repository": "davideceolin/FAReviews",
-      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
-      "source_path": "1_reviews.csv",
-      "git_blob": "1fd8b27130c18025e4cf922a996f584b1f0f85ce"
-    },
-    {
-      "path": "Data/Argumentation/results.pkl",
-      "repository": "davideceolin/FAReviews",
-      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
-      "source_path": "results.pkl",
-      "git_blob": "00edc29769ba30343e85e0358038615f6f78ad27"
-    },
-    {
-      "path": "Data/Argumentation/reviews_res.csv",
-      "repository": "davideceolin/FAReviews",
-      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
-      "source_path": "reviews_res.csv",
-      "git_blob": "2744eaa8005a29ac749652c7b85a473dbf2e2aa7"
-    },
-    {
-      "path": "Data/Argumentation/AMAZON_FASHION_5_SMALL.gz",
-      "git_blob": "857f03c6055765b2f44eadcd5aa195c8bb7e96e9",
-      "source": "Amazon Review Data (2018), Amazon Fashion subset"
     }
   ],
+  "task_assignment_counts": {
+    "V1": {
+      "units": 190,
+      "slots": 1900,
+      "distinct_documents": 231
+    },
+    "V2": {
+      "units": 242,
+      "slots": 2420,
+      "distinct_documents": 484
+    }
+  },
+  "task_assignment_sources": {
+    "V1": {
+      "source_path": "resources/hits.json",
+      "git_blob": "ce499e8650e1fedafcc8ed27e95f930af14c737a"
+    },
+    "V2": {
+      "source_path": "models/hits.json",
+      "git_blob": "e1713f7f8d48cb5d9c24661739d72389d4891120"
+    }
+  },
+  "crosswalk_source": {
+    "source_path": "models/Dataframe/workers_data_merged.csv",
+    "git_blob": "3e8c2de6b6a0b6f14cccfe3cf98d6de3623812d9"
+  },
   "explainability_sources": {
+    "form_url": "https://forms.gle/srGJpGyYBzWd9RTaA",
+    "individual_responses_available": false,
     "manuscripts": [
       {
         "doi": "10.1007/978-3-030-74296-6_6",
-        "table": 2
+        "table": 2,
+        "source_path": "Assessing The Quality of Online Reviews (ICWE 2021)/main.tex",
+        "size_bytes": 78302,
+        "sha256": "c9e41221f7b4288261cce49d204bb752eca13a1ae8ad463ae7e11b5f0439aa01"
       },
       {
         "doi": "10.1016/j.is.2022.102107",
-        "table": 5
+        "table": 5,
+        "source_path": "Transparent Assessment of Information Quality (IS)/elsarticle-template.tex",
+        "size_bytes": 115562,
+        "sha256": "f758241dabf7ff549e0f621f5f1b8cf541a476bd44e7d3ee0d8916e48b886919"
       }
     ],
-    "individual_responses_available": false
-  }
+    "figures": [
+      {
+        "path": "Data/Explainability/questionnaire.png",
+        "role": "questionnaire example",
+        "source_path": "Assessing The Quality of Online Reviews (ICWE 2021)/questionnaire.png",
+        "size_bytes": 51497,
+        "sha256": "fa82c31d8fa22ac13994c566e1455b38ce37c75c1d51cd26d011117d7d86f71d",
+        "identical_source_path": "Transparent Assessment of Information Quality (IS)/questionnaire.png"
+      },
+      {
+        "path": "Data/Explainability/review1.png",
+        "role": "draft distribution figure for review 1",
+        "source_path": "Assessing The Quality of Online Reviews (ICWE 2021)/review1.png",
+        "size_bytes": 10913,
+        "sha256": "a488c5c7038f26cc2dfdf71e8636a8c974d37b9f8527d29937f963e6c7cd979e"
+      },
+      {
+        "path": "Data/Explainability/review2.png",
+        "role": "draft distribution figure for review 2",
+        "source_path": "Assessing The Quality of Online Reviews (ICWE 2021)/review2.png",
+        "size_bytes": 10168,
+        "sha256": "1cea26fc36499a0a88d77445e4b65acb3519840806961484e4f66c17acd3a15a"
+      }
+    ]
+  },
+  "product_metadata_sources": {
+    "revision": "ab04b47b440c5782e9b488202fd35772189ca778",
+    "sources": {
+      "data/AMAZON_FASHION.gz": "71b19575344ead172775cc0ba29706ba906be8a5",
+      "data/meta_AMAZON_FASHION.gz": "c9d24e2382d71a97715b49190f7c00616e0ac277"
+    },
+    "argumentation_products": 31,
+    "v2_assigned_products": 484,
+    "v1_confirmed_products": 14,
+    "v1_candidate_products": 33,
+    "distinct_products": 498,
+    "source_metadata_records": 186637,
+    "uncompressed_size_bytes": 1120347,
+    "uncompressed_sha256": "6566c08dc888c441ad3d2a6e0f8c1bf4cfcfb06acb6092e7e5cc71ec97c4fe38",
+    "v1_document_status": {
+      "ambiguous": 206,
+      "unique_candidate": 25
+    },
+    "v1_selected_status": {
+      "ambiguous": 205,
+      "unique_candidate": 25
+    }
+  },
+  "records": {
+    "Data/reviews.csv": 714,
+    "DataFrame/workers_answers.csv": 3850,
+    "DataFrame/workers_acl.csv": 385,
+    "DataFrame/workers_user_agents.csv": 385,
+    "DataFrame/workers_mturk_data.csv": 135,
+    "DataFrame/questionnaire_summary.csv": 93,
+    "DataFrame/workers_questionnaire.csv": 3850,
+    "Data/review_argumentation_links.csv": 1958,
+    "Data/review_product_links.csv": 1400,
+    "Data/Explainability/informativeness_counts.csv": 2,
+    "Data/products.jsonl.gz": 498,
+    "Data/Argumentation/1_reviews.csv": 3176,
+    "Data/Argumentation/reviews_res.csv": 3176
+  },
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 2855,
+      "sha256": "52e69b2f6591b3f7226e38554d834fe8f05ec6b20eec741bd672c8c806378b96"
+    },
+    {
+      "path": "CITATION.cff",
+      "size_bytes": 1864,
+      "sha256": "9ac52484760a694b9ae8bc5844d74840425411aaa6684ef9294efe5b054518d8"
+    },
+    {
+      "path": "Code/1-Dataset.ipynb",
+      "size_bytes": 11863,
+      "sha256": "59b24f84f549f0759cc97e3e23fd557ec1af6e9fd7404aaef44636160c0deb44"
+    },
+    {
+      "path": "Code/2-ArgumentationAnalysis.ipynb",
+      "size_bytes": 3291,
+      "sha256": "66fe89c2130725cd539e22ae9fb338d575bf28ae1cbbdbdbd0c8ddd9e64e1195"
+    },
+    {
+      "path": "Code/3-CrowdAnalysis.ipynb",
+      "size_bytes": 9262,
+      "sha256": "96e6f3821dafefd927a9e02c0d33566d5d6d8a60824671694029ff1903b45dc6"
+    },
+    {
+      "path": "Code/4-ExplainabilityAnalysis.ipynb",
+      "size_bytes": 3128,
+      "sha256": "691854668498928357f365d1b2e60e6cf125e7d2e7e054a6c9dc5e859ae62455"
+    },
+    {
+      "path": "Code/environment.yml",
+      "size_bytes": 148,
+      "sha256": "eec9effd895c0ec7b20c6717ded71c2bd038374449fd884482cc715c83bae4ba"
+    },
+    {
+      "path": "Crowdsourcing Task/V1/hits.json",
+      "size_bytes": 686333,
+      "sha256": "0f9608b901bcb4c5b862d1ae91db261121ff842983dd6a76aa7e94af3895915f"
+    },
+    {
+      "path": "Crowdsourcing Task/V2/hits.json",
+      "size_bytes": 1409843,
+      "sha256": "4f6051adafdb19ff767e622687dbe58c7304ff0e8a1e989695a59c7f77a0b8c5"
+    },
+    {
+      "path": "Crowdsourcing Task/dimensions.json",
+      "size_bytes": 7445,
+      "sha256": "a620c88059e549ede208c882d1a9e175535ee756b7a1a8872854e0d9c6f0a7cd"
+    },
+    {
+      "path": "Crowdsourcing Task/instructions.html",
+      "size_bytes": 4873,
+      "sha256": "5dd7ba369db9024babc43b24f5d28b17c23a2550c783bc1af56d3aa767929a91"
+    },
+    {
+      "path": "Crowdsourcing Task/instructions.json",
+      "size_bytes": 4,
+      "sha256": "5239a7754876b9a70871c45e41f1bd9abbd91ed2de67af926c1cfcc9c9377d51"
+    },
+    {
+      "path": "Crowdsourcing Task/questionnaires.json",
+      "size_bytes": 3312,
+      "sha256": "53fb278fd7400e548bc2c1ae99dd15bbe6cddc9378115d44aaab58db1ec2fca6"
+    },
+    {
+      "path": "Crowdsourcing Task/task.json",
+      "size_bytes": 276,
+      "sha256": "a1b40d360cb5ad79f6c1695503533bf72485abf67b387904aafbe8c15339d7ed"
+    },
+    {
+      "path": "Data/Argumentation/1_prods.pkl",
+      "size_bytes": 696,
+      "sha256": "00f1f3b8188693e4c70c66db908ddf61e9a553b15596cfa13797effa740a604d"
+    },
+    {
+      "path": "Data/Argumentation/1_prods_mc.pkl",
+      "size_bytes": 53483778,
+      "sha256": "5890ed8f450376d956f59d82e2788d2311353fbe7c1e51b8f928dd7aabb48786"
+    },
+    {
+      "path": "Data/Argumentation/1_reviews.csv",
+      "size_bytes": 510582,
+      "sha256": "d002b36cc224a6cdf1d6fb722067b7033cd6363a2e6a30eda571f18d39b314ae"
+    },
+    {
+      "path": "Data/Argumentation/AMAZON_FASHION_5_SMALL.gz",
+      "size_bytes": 287013,
+      "sha256": "5c73b65d0a5cc5dcd905b75a87086c37513ff0d023b02b381e729ab8a9541cb6"
+    },
+    {
+      "path": "Data/Argumentation/results.pkl",
+      "size_bytes": 642,
+      "sha256": "c871d46fec1cf41cf12e45d5061c84a2bcd846c4be24b396c95e8a98fe2ac0de"
+    },
+    {
+      "path": "Data/Argumentation/reviews_res.csv",
+      "size_bytes": 1657118,
+      "sha256": "e1d447e34ee3d66dab2b548f85a4b728e145e0aaf427ecffa53c612593e1a019"
+    },
+    {
+      "path": "Data/Explainability/informativeness_counts.csv",
+      "size_bytes": 122,
+      "sha256": "5a0ca69b608cbd3f9fd4e99fa7f4763647764629b88d02cde9436fa99d9d8fd1"
+    },
+    {
+      "path": "Data/Explainability/questionnaire.png",
+      "size_bytes": 51497,
+      "sha256": "fa82c31d8fa22ac13994c566e1455b38ce37c75c1d51cd26d011117d7d86f71d"
+    },
+    {
+      "path": "Data/Explainability/review1.png",
+      "size_bytes": 10913,
+      "sha256": "a488c5c7038f26cc2dfdf71e8636a8c974d37b9f8527d29937f963e6c7cd979e"
+    },
+    {
+      "path": "Data/Explainability/review2.png",
+      "size_bytes": 10168,
+      "sha256": "1cea26fc36499a0a88d77445e4b65acb3519840806961484e4f66c17acd3a15a"
+    },
+    {
+      "path": "Data/products.jsonl.gz",
+      "size_bytes": 253261,
+      "sha256": "c41e1f006fa5f36293bc4806de536a8aa9d0a4fee3e5847ee1f5721156df0b24"
+    },
+    {
+      "path": "Data/review_argumentation_links.csv",
+      "size_bytes": 70165,
+      "sha256": "a6f41da60797b884bffba370814e2de0745f7f69b8b5e9553fef82980c14cf1e"
+    },
+    {
+      "path": "Data/review_product_links.csv",
+      "size_bytes": 61743,
+      "sha256": "513ec642558d8dc9283d2655f6aaa339beb82b366e6a5bdc62c3dd653a668f66"
+    },
+    {
+      "path": "Data/reviews.csv",
+      "size_bytes": 197335,
+      "sha256": "55e95ba2fc490ee74fe9a1c0ed76155c739cb0a87f99fe155a19de6b67a1ff60"
+    },
+    {
+      "path": "DataFrame/questionnaire_summary.csv",
+      "size_bytes": 3373,
+      "sha256": "fc9a5a04d0cb86696f593a0d835efd09889db02b6bbefc439ef62cc046f44472"
+    },
+    {
+      "path": "DataFrame/workers_acl.csv",
+      "size_bytes": 24524,
+      "sha256": "9026c5dcc0801d19b84652debd3307789b5d17fe087b350d9e4b297fcd9f0b9d"
+    },
+    {
+      "path": "DataFrame/workers_answers.csv",
+      "size_bytes": 787837,
+      "sha256": "8c41e1f3f216de4b9c664e502761ba1090be6871ff35012a471f390b005c8002"
+    },
+    {
+      "path": "DataFrame/workers_mturk_data.csv",
+      "size_bytes": 6885,
+      "sha256": "22cc997b7a489b77d696cc67e84bbe07a1df9c80ed9c47ed368f754f2d63e806"
+    },
+    {
+      "path": "DataFrame/workers_questionnaire.csv",
+      "size_bytes": 541913,
+      "sha256": "6e986bf1934ceb1758044a2a1edc5cf36842f4c8ac1ab07d2d5939679d7c8f9e"
+    },
+    {
+      "path": "DataFrame/workers_user_agents.csv",
+      "size_bytes": 22550,
+      "sha256": "530033252f7192737e9252ad1b9b5da18bee47f71d69e1965996f22870d686ac"
+    },
+    {
+      "path": "LICENSE.md",
+      "size_bytes": 361,
+      "sha256": "68057c8b7f51b604ae2f85a900138da28b0a827a6b25946e6bf1e543b0a77080"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 17360,
+      "sha256": "ea57e7581ad6dde0f718a938bd664294d063b9442f61679facf95d506699d465"
+    },
+    {
+      "path": "RIGHTS.md",
+      "size_bytes": 3055,
+      "sha256": "cddf5ccf649c732f90ec9214561ee82f1c841eac6e5a262b6a5bb30671c1a359"
+    },
+    {
+      "path": "Software/2022/compute_scores2.py",
+      "size_bytes": 4123,
+      "sha256": "8fc5a897366735eb814b6a561ec7bf76871f88865144035175e2e40c5a8d1aa2"
+    },
+    {
+      "path": "Software/2022/graph_creation3.py",
+      "size_bytes": 6745,
+      "sha256": "95fc6c347420f5e771891f8e8599eb125907a47c9769498abd0dc7843d8bbd55"
+    },
+    {
+      "path": "Software/2022/graph_creation_3.py",
+      "size_bytes": 11246,
+      "sha256": "e87cba1fa8a22352ed4ec3e8ef9ee7ab21e71169439b600c5998f9682605da57"
+    },
+    {
+      "path": "Software/2022/requirements.txt",
+      "size_bytes": 77,
+      "sha256": "b6845c113316a032842a78673cccfa99345c373599a7201bb1121fce3b50707c"
+    },
+    {
+      "path": "Software/2022/validation.py",
+      "size_bytes": 17579,
+      "sha256": "8cef9725373470e8f19bc94481b5bf98fd573548a7f11748d17fa7e4845879e4"
+    },
+    {
+      "path": "Software/CITATION.cff",
+      "size_bytes": 520,
+      "sha256": "360668db8b6007223d1b754bed9307f4f605a078c382f0543d695324919afe7d"
+    },
+    {
+      "path": "Software/CONTRIBUTING.md",
+      "size_bytes": 3301,
+      "sha256": "d5ba809308e438fe4657d8af352ae7e06cadfa13d4b2da1c00908f0ff1a87fe0"
+    },
+    {
+      "path": "Software/Data_analysis/evaluation.py",
+      "size_bytes": 871,
+      "sha256": "ada1c6d3feb2f88e28808e86454caca36c13a76b1d52d4b778db1c94fa702738"
+    },
+    {
+      "path": "Software/Data_analysis/split_data.py",
+      "size_bytes": 1135,
+      "sha256": "6a1b783b77cc14ae2aa878cc0b2f0ac1c36344a4f87035284d4485029bb2d5b2"
+    },
+    {
+      "path": "Software/Data_analysis/validation.py",
+      "size_bytes": 18244,
+      "sha256": "60dd95127d66ba073e93a829bab8c42cbae04d2b5d997c4f9aba209cce78f286"
+    },
+    {
+      "path": "Software/FAReviews.py",
+      "size_bytes": 7572,
+      "sha256": "999558f57eecff6858f66e4ed007f0828f1f09ba08aff366013ff11d801aace1"
+    },
+    {
+      "path": "Software/LICENSE",
+      "size_bytes": 11359,
+      "sha256": "38fcd5e9b1c63c25c5ca5ca2091dc66002be10ff2c78b0db71b80ef3b0d8335a"
+    },
+    {
+      "path": "Software/README.md",
+      "size_bytes": 5194,
+      "sha256": "cfca242e6828a3ccbb98aeca31fbdd42d092d64cf9834935b720297c45061e57"
+    },
+    {
+      "path": "Software/__init__py",
+      "size_bytes": 16,
+      "sha256": "6a4000ad50cb47a07dc2516ead0a3eca1093eb2c9a41729fffaf89d6a42231b7"
+    },
+    {
+      "path": "Software/argue/README.md",
+      "size_bytes": 922,
+      "sha256": "03a16ac34851b2135201bf0e824e8b2e1d43bdc501c3e416a68075d9ae92f89b"
+    },
+    {
+      "path": "Software/argue/arg2.pl",
+      "size_bytes": 2183,
+      "sha256": "37caf6d6fac78097226e4691075a8e08e4b4da8e58c63b4f6b6417ca897882ca"
+    },
+    {
+      "path": "Software/argue/argue.P",
+      "size_bytes": 1781,
+      "sha256": "37cf3f97ac1b4b7bb713b5de9df7ce1d215aeb3fefa4e5b814e3f78c67b68cc2"
+    },
+    {
+      "path": "Software/argue/argue.pl",
+      "size_bytes": 3753,
+      "sha256": "3fe28669d5af06381812f29571803fcc0339857c1467edd3b65f3983b72c3ec7"
+    },
+    {
+      "path": "Software/argue/argue_json.pl",
+      "size_bytes": 3101,
+      "sha256": "2a1d5a58399618455c3d9d3a073062a6486f51d010a1760f0e9de7816f239982"
+    },
+    {
+      "path": "Software/argue/argument.pl",
+      "size_bytes": 572,
+      "sha256": "b1d19d1d4bf762413ec65aa993ed704fcdff5979eba42a06d0f65a2d96d7b150"
+    },
+    {
+      "path": "Software/argue/curl-run.sh",
+      "size_bytes": 90,
+      "sha256": "8903afaff3c65292356ea0fd609f10795cdd188d50d851f81bfd95af6b61ccb5"
+    },
+    {
+      "path": "Software/argue/disco.pl",
+      "size_bytes": 793,
+      "sha256": "a7e789a40cc353099661db197306459300d03cd1dcc4b4f149df8da72ccfb169"
+    },
+    {
+      "path": "Software/argue/disco/graph01.json",
+      "size_bytes": 1145,
+      "sha256": "9c4341acb771fc079072faf4c30a36e95110b68280a5e11fe31796432cc1a80c"
+    },
+    {
+      "path": "Software/argue/disco/graph02.json",
+      "size_bytes": 1110,
+      "sha256": "156fa4fcd41c1079bc2fb94de26a27675d2120f2c5e65a6a54969b85ace064f0"
+    },
+    {
+      "path": "Software/argue/disco/graph03.json",
+      "size_bytes": 2131,
+      "sha256": "ac9d470c3f73f613a8d609d6feddf81c3df958508360c8b36216c1c04e099495"
+    },
+    {
+      "path": "Software/argue/disco/graph04.json",
+      "size_bytes": 478,
+      "sha256": "8b4e861c92fe8d491c31abb7fe5bf2d5f6f17c7e2235fd1fa4c26dafa609b5c1"
+    },
+    {
+      "path": "Software/argue/disco/graph05.json",
+      "size_bytes": 539,
+      "sha256": "f4b03b704b79251ad7990d3e7311f21c130c193c57cfdf04e76aa6c4df098783"
+    },
+    {
+      "path": "Software/argue/disco/graph06.json",
+      "size_bytes": 668,
+      "sha256": "38e8215a868ff30afe85e9b2ef12e5f3d6db134189365619009ead8224eb755f"
+    },
+    {
+      "path": "Software/argue/disco/graph07.json",
+      "size_bytes": 729,
+      "sha256": "53d1162fc661f0b481a8e6d4bf2aa8193ff8a298a2caeff5a16d62d8469e1746"
+    },
+    {
+      "path": "Software/argue/disco/graph08.json",
+      "size_bytes": 476,
+      "sha256": "bd74ccc100e6fa5dc5025a7d8b982a78b58977ff5ebcf653483c246d780ef8ac"
+    },
+    {
+      "path": "Software/argue/disco/graph09.json",
+      "size_bytes": 860,
+      "sha256": "b98453f0e96a29af9d7bc68da047376310ab475c24afd36c140dcfd59deee4e5"
+    },
+    {
+      "path": "Software/argue/g01.json",
+      "size_bytes": 872,
+      "sha256": "dc19a5a35df25e2eb6bbcf15682e6e3c1c3150e145cec06ec19ee6fec0101af9"
+    },
+    {
+      "path": "Software/argue/server.pl",
+      "size_bytes": 374,
+      "sha256": "7872d8b77da81a35f7a0826e90bdaec98d64faabad75ab5a8b58d72c8219cfe8"
+    },
+    {
+      "path": "Software/argue/swish-ask.sh",
+      "size_bytes": 1990,
+      "sha256": "8052d8ca82057ce4f459d8a5248350ce5155097c248fc07019b8a587dcb24e09"
+    },
+    {
+      "path": "Software/argue/test.pl",
+      "size_bytes": 367,
+      "sha256": "bafdc78e7a8a89f84bc6a31ee343ed85c47cf80dd9681806e93110da9ac9ee53"
+    },
+    {
+      "path": "Software/requirements.txt",
+      "size_bytes": 306,
+      "sha256": "d00fc15971f54d43c3a9e1151d97df53177e28395e295a2703f1d1d18cdee612"
+    },
+    {
+      "path": "Software/tests/test_compute_scores2.py",
+      "size_bytes": 636,
+      "sha256": "98d0ef52a390cc0ac0b48d5f5c84aafc9a1abf5f1814de44ae86992ab540037c"
+    },
+    {
+      "path": "Software/utils/compute_scores.py",
+      "size_bytes": 6179,
+      "sha256": "b6d0d09211db18909f9730937e8dd51ba72172346d9a2461b004c977bf238cd1"
+    },
+    {
+      "path": "Software/utils/graph_creation.py",
+      "size_bytes": 6530,
+      "sha256": "e353022e6ddd5040c8ee866753e338cc31a7f1f78a67f3ade15b97e088f9aaef"
+    },
+    {
+      "path": "Software/utils/graph_solver.py",
+      "size_bytes": 11285,
+      "sha256": "b8cef1192d9d02de15c4d0bc65d126ac9714c00fc7cc0a8d0ebc098e4a72167a"
+    }
+  ]
 }

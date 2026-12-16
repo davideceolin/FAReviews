@@ -1,9 +1,5 @@
 # Transparent Assessment of Information Quality of Online Reviews Using Formal Argumentation Theory
 
-> **Version 1.1 proposal:** This branch contains the proposed documentation, four analysis notebooks, the original task configuration, the original and historical software, the two review association tables, the questionnaire summary and the published RQ3 response counts. The original argumentation corpus, features, product and result files are included unchanged. The RQ1 and RQ3 notebooks have their input data in this proposal. The remaining crowd data, task assignments, product metadata and explainability figures are not included yet. The historical scripts retain their applicable rights; their inclusion is proposed for review by the authors. The manifest covers the supplied data and original materials only; the complete release and its checksums remain separate pending agreement on distribution.
->
-> The proposed dataset structure starts at the repository root. The existing software and its paths remain unchanged in this proposal. For the original software usage instructions, see the [original README at the pinned revision](https://github.com/davideceolin/FAReviews/blob/6002edefe2fc6712fb1915cf900346610182d43e/README.md).
-
 Version 1.1 brings together the argumentation data, software, crowd judgments, task configurations and analysis notebooks associated with the studies published at ICWE 2021 and in *Information Systems* (2022). See `CHANGELOG.md` for the original study materials and the changes in this version.
 
 The dataset was curated by **Michael Soprano** (University of Udine).
