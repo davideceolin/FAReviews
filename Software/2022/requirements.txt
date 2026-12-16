@@ -1,0 +1,9 @@
+spacy
+spacy_readability
+pytextrank
+gensim
+networkx
+pandas
+nltk
+sklearn
+numpy

@@ -1,0 +1,9 @@
+Code/** -text
+Data/** -text
+DataFrame/** -text
+Software/** -text
+"Crowdsourcing Task/**" -text
+*.md -text
+*.cff -text
+source_manifest.json -text
+SHA256SUMS -text
