@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "Please cite the associated studies and original data sources when using these materials."
+type: dataset
+version: "1.1"
+title: "Transparent Assessment of Information Quality of Online Reviews Using Formal Argumentation Theory"
+authors:
+  - family-names: Ceolin
+    given-names: Davide
+  - family-names: Primiero
+    given-names: Giuseppe
+  - family-names: Soprano
+    given-names: Michael
+  - family-names: Wielemaker
+    given-names: Jan
+preferred-citation:
+  type: article
+  title: "Transparent assessment of information quality of online reviews using formal argumentation theory"
+  authors:
+    - family-names: Ceolin
+      given-names: Davide
+    - family-names: Primiero
+      given-names: Giuseppe
+    - family-names: Soprano
+      given-names: Michael
+    - family-names: Wielemaker
+      given-names: Jan
+  journal: Information Systems
+  volume: 110
+  year: 2022
+  article-number: "102107"
+  doi: "10.1016/j.is.2022.102107"
+references:
+  - type: conference-paper
+    title: "Assessing the Quality of Online Reviews Using Formal Argumentation Theory"
+    authors:
+      - family-names: Ceolin
+        given-names: Davide
+      - family-names: Primiero
+        given-names: Giuseppe
+      - family-names: Wielemaker
+        given-names: Jan
+      - family-names: Soprano
+        given-names: Michael
+    collection-title: "Web Engineering"
+    year: 2021
+    start: 71
+    end: 87
+    doi: "10.1007/978-3-030-74296-6_6"
+  - type: conference-paper
+    title: "Justifying Recommendations using Distantly-Labeled Reviews and Fine-Grained Aspects"
+    authors:
+      - family-names: Ni
+        given-names: Jianmo
+      - family-names: Li
+        given-names: Jiacheng
+      - family-names: McAuley
+        given-names: Julian
+    year: 2019
+    doi: "10.18653/v1/D19-1018"
