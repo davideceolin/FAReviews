@@ -1,8 +1,8 @@
 # Transparent Assessment of Information Quality of Online Reviews Using Formal Argumentation Theory
 
-> **Version 1.1 proposal:** This branch contains the proposed documentation and analysis notebooks, together with the original software documentation and license. The dataset files, full software collection and integrity records described below are not included yet. The notebooks require the complete dataset. The final distribution scope is subject to review by the study authors.
+> **Version 1.1 proposal:** This branch contains the proposed documentation, four analysis notebooks, the original task configuration, a copy of the software from the current public repository and the published RQ3 response counts. The RQ3 notebook can be run with these files. The remaining dataset files and historical software artifacts are not included yet. The manifest covers the supplied data and original materials only; the complete release and its checksums remain separate pending agreement on distribution.
 >
-> The proposed dataset structure starts at the repository root. The existing software and its paths remain unchanged in this proposal. For the original software usage instructions, see the [original README at the pinned revision](https://github.com/davideceolin/FAReviews/blob/6002edefe2fc6712fb1915cf900346610182d43e/README.md). Copies of the original README, citation metadata and license are preserved in `Software/`.
+> The proposed dataset structure starts at the repository root. The existing software and its paths remain unchanged in this proposal. For the original software usage instructions, see the [original README at the pinned revision](https://github.com/davideceolin/FAReviews/blob/6002edefe2fc6712fb1915cf900346610182d43e/README.md).
 
 Version 1.1 brings together the argumentation data, software, crowd judgments, task configurations and analysis notebooks associated with the studies published at ICWE 2021 and in *Information Systems* (2022). See `CHANGELOG.md` for the original study materials and the changes in this version.
 
