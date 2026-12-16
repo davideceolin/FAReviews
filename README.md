@@ -93,7 +93,7 @@ In `workers_answers.csv`, the eight `doc_*_value` fields preserve the recorded s
 
 Use `review_id` and `task_version` to join judgments with the review table. Use `completion_id` to join judgments with completion, browser and assignment data. The `worker_key` field identifies the same participant across the included crowd tables. These identifiers are pseudonyms.
 
-The assignment data cover 135 of the 385 completions. Missing assignment metadata do not indicate an unsuccessful task or a failed quality check.
+The assignment data cover 135 of the 145 V1 completions. No assignment metadata are available for the 240 V2 completions in the original files. Missing assignment metadata do not indicate an unsuccessful task or a failed quality check.
 
 The questionnaire table contains the question, answer, recorded value and questionnaire activity for ten questions per completion. The separate questionnaire summary reports counts for 20 combinations of task version and question, without participant links. In the summary only, rare categories are grouped, small counts are suppressed and responses outside the stored standard categories are grouped separately.
 
