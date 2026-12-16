@@ -34,44 +34,19 @@
       "sha256": "5a0ca69b608cbd3f9fd4e99fa7f4763647764629b88d02cde9436fa99d9d8fd1"
     },
     {
-      "path": "Software/CITATION.cff",
-      "size_bytes": 520,
-      "sha256": "360668db8b6007223d1b754bed9307f4f605a078c382f0543d695324919afe7d"
+      "path": "Data/review_argumentation_links.csv",
+      "size_bytes": 70165,
+      "sha256": "a6f41da60797b884bffba370814e2de0745f7f69b8b5e9553fef82980c14cf1e"
     },
     {
-      "path": "Software/CONTRIBUTING.md",
-      "size_bytes": 3301,
-      "sha256": "d5ba809308e438fe4657d8af352ae7e06cadfa13d4b2da1c00908f0ff1a87fe0"
+      "path": "Data/review_product_links.csv",
+      "size_bytes": 61743,
+      "sha256": "513ec642558d8dc9283d2655f6aaa339beb82b366e6a5bdc62c3dd653a668f66"
     },
     {
-      "path": "Software/Data_analysis/evaluation.py",
-      "size_bytes": 871,
-      "sha256": "ada1c6d3feb2f88e28808e86454caca36c13a76b1d52d4b778db1c94fa702738"
-    },
-    {
-      "path": "Software/Data_analysis/split_data.py",
-      "size_bytes": 1135,
-      "sha256": "6a1b783b77cc14ae2aa878cc0b2f0ac1c36344a4f87035284d4485029bb2d5b2"
-    },
-    {
-      "path": "Software/Data_analysis/validation.py",
-      "size_bytes": 18244,
-      "sha256": "60dd95127d66ba073e93a829bab8c42cbae04d2b5d997c4f9aba209cce78f286"
-    },
-    {
-      "path": "Software/FAReviews.py",
-      "size_bytes": 7572,
-      "sha256": "999558f57eecff6858f66e4ed007f0828f1f09ba08aff366013ff11d801aace1"
-    },
-    {
-      "path": "Software/LICENSE",
-      "size_bytes": 11359,
-      "sha256": "38fcd5e9b1c63c25c5ca5ca2091dc66002be10ff2c78b0db71b80ef3b0d8335a"
-    },
-    {
-      "path": "Software/README.md",
-      "size_bytes": 5194,
-      "sha256": "cfca242e6828a3ccbb98aeca31fbdd42d092d64cf9834935b720297c45061e57"
+      "path": "DataFrame/questionnaire_summary.csv",
+      "size_bytes": 3373,
+      "sha256": "fc9a5a04d0cb86696f593a0d835efd09889db02b6bbefc439ef62cc046f44472"
     },
     {
       "path": "Software/__init__py",
@@ -79,14 +54,39 @@
       "sha256": "6a4000ad50cb47a07dc2516ead0a3eca1093eb2c9a41729fffaf89d6a42231b7"
     },
     {
-      "path": "Software/argue/README.md",
-      "size_bytes": 922,
-      "sha256": "03a16ac34851b2135201bf0e824e8b2e1d43bdc501c3e416a68075d9ae92f89b"
+      "path": "Software/2022/compute_scores2.py",
+      "size_bytes": 4123,
+      "sha256": "8fc5a897366735eb814b6a561ec7bf76871f88865144035175e2e40c5a8d1aa2"
+    },
+    {
+      "path": "Software/2022/graph_creation_3.py",
+      "size_bytes": 11246,
+      "sha256": "e87cba1fa8a22352ed4ec3e8ef9ee7ab21e71169439b600c5998f9682605da57"
+    },
+    {
+      "path": "Software/2022/graph_creation3.py",
+      "size_bytes": 6745,
+      "sha256": "95fc6c347420f5e771891f8e8599eb125907a47c9769498abd0dc7843d8bbd55"
+    },
+    {
+      "path": "Software/2022/requirements.txt",
+      "size_bytes": 77,
+      "sha256": "b6845c113316a032842a78673cccfa99345c373599a7201bb1121fce3b50707c"
+    },
+    {
+      "path": "Software/2022/validation.py",
+      "size_bytes": 17579,
+      "sha256": "8cef9725373470e8f19bc94481b5bf98fd573548a7f11748d17fa7e4845879e4"
     },
     {
       "path": "Software/argue/arg2.pl",
       "size_bytes": 2183,
       "sha256": "37caf6d6fac78097226e4691075a8e08e4b4da8e58c63b4f6b6417ca897882ca"
+    },
+    {
+      "path": "Software/argue/argue_json.pl",
+      "size_bytes": 3101,
+      "sha256": "2a1d5a58399618455c3d9d3a073062a6486f51d010a1760f0e9de7816f239982"
     },
     {
       "path": "Software/argue/argue.P",
@@ -97,11 +97,6 @@
       "path": "Software/argue/argue.pl",
       "size_bytes": 3753,
       "sha256": "3fe28669d5af06381812f29571803fcc0339857c1467edd3b65f3983b72c3ec7"
-    },
-    {
-      "path": "Software/argue/argue_json.pl",
-      "size_bytes": 3101,
-      "sha256": "2a1d5a58399618455c3d9d3a073062a6486f51d010a1760f0e9de7816f239982"
     },
     {
       "path": "Software/argue/argument.pl",
@@ -169,6 +164,11 @@
       "sha256": "dc19a5a35df25e2eb6bbcf15682e6e3c1c3150e145cec06ec19ee6fec0101af9"
     },
     {
+      "path": "Software/argue/README.md",
+      "size_bytes": 922,
+      "sha256": "03a16ac34851b2135201bf0e824e8b2e1d43bdc501c3e416a68075d9ae92f89b"
+    },
+    {
       "path": "Software/argue/server.pl",
       "size_bytes": 374,
       "sha256": "7872d8b77da81a35f7a0826e90bdaec98d64faabad75ab5a8b58d72c8219cfe8"
@@ -182,6 +182,46 @@
       "path": "Software/argue/test.pl",
       "size_bytes": 367,
       "sha256": "bafdc78e7a8a89f84bc6a31ee343ed85c47cf80dd9681806e93110da9ac9ee53"
+    },
+    {
+      "path": "Software/CITATION.cff",
+      "size_bytes": 520,
+      "sha256": "360668db8b6007223d1b754bed9307f4f605a078c382f0543d695324919afe7d"
+    },
+    {
+      "path": "Software/CONTRIBUTING.md",
+      "size_bytes": 3301,
+      "sha256": "d5ba809308e438fe4657d8af352ae7e06cadfa13d4b2da1c00908f0ff1a87fe0"
+    },
+    {
+      "path": "Software/Data_analysis/evaluation.py",
+      "size_bytes": 871,
+      "sha256": "ada1c6d3feb2f88e28808e86454caca36c13a76b1d52d4b778db1c94fa702738"
+    },
+    {
+      "path": "Software/Data_analysis/split_data.py",
+      "size_bytes": 1135,
+      "sha256": "6a1b783b77cc14ae2aa878cc0b2f0ac1c36344a4f87035284d4485029bb2d5b2"
+    },
+    {
+      "path": "Software/Data_analysis/validation.py",
+      "size_bytes": 18244,
+      "sha256": "60dd95127d66ba073e93a829bab8c42cbae04d2b5d997c4f9aba209cce78f286"
+    },
+    {
+      "path": "Software/FAReviews.py",
+      "size_bytes": 7572,
+      "sha256": "999558f57eecff6858f66e4ed007f0828f1f09ba08aff366013ff11d801aace1"
+    },
+    {
+      "path": "Software/LICENSE",
+      "size_bytes": 11359,
+      "sha256": "38fcd5e9b1c63c25c5ca5ca2091dc66002be10ff2c78b0db71b80ef3b0d8335a"
+    },
+    {
+      "path": "Software/README.md",
+      "size_bytes": 5194,
+      "sha256": "cfca242e6828a3ccbb98aeca31fbdd42d092d64cf9834935b720297c45061e57"
     },
     {
       "path": "Software/requirements.txt",
@@ -454,6 +494,41 @@
       "revision": "6002edefe2fc6712fb1915cf900346610182d43e",
       "source_path": "utils/graph_solver.py",
       "git_blob": "18d298eb26f407a27460f324d13888890211c869"
+    },
+    {
+      "path": "Software/2022/compute_scores2.py",
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "compute_scores2.py",
+      "git_blob": "fc11165abb2904b40cd79cf893682479108b1af4"
+    },
+    {
+      "path": "Software/2022/graph_creation3.py",
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "graph_creation3.py",
+      "git_blob": "1168f3b2abdbe60bece50f5a8238d20757756b3a"
+    },
+    {
+      "path": "Software/2022/graph_creation_3.py",
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "graph_creation_3.py",
+      "git_blob": "2cd2d9543d4e2f90989eedb72d6a02b90e2daba5"
+    },
+    {
+      "path": "Software/2022/requirements.txt",
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "requirements.txt",
+      "git_blob": "95bad5719ac2b27d1722a48075c92de967755fd1"
+    },
+    {
+      "path": "Software/2022/validation.py",
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "validation.py",
+      "git_blob": "654ad93e7cdd102ad0486d417d7181afaecdbada"
     }
   ],
   "explainability_sources": {
