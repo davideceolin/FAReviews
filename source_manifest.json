@@ -29,6 +29,36 @@
       "sha256": "a1b40d360cb5ad79f6c1695503533bf72485abf67b387904aafbe8c15339d7ed"
     },
     {
+      "path": "Data/Argumentation/1_prods_mc.pkl",
+      "size_bytes": 53483778,
+      "sha256": "5890ed8f450376d956f59d82e2788d2311353fbe7c1e51b8f928dd7aabb48786"
+    },
+    {
+      "path": "Data/Argumentation/1_prods.pkl",
+      "size_bytes": 696,
+      "sha256": "00f1f3b8188693e4c70c66db908ddf61e9a553b15596cfa13797effa740a604d"
+    },
+    {
+      "path": "Data/Argumentation/1_reviews.csv",
+      "size_bytes": 510582,
+      "sha256": "d002b36cc224a6cdf1d6fb722067b7033cd6363a2e6a30eda571f18d39b314ae"
+    },
+    {
+      "path": "Data/Argumentation/AMAZON_FASHION_5_SMALL.gz",
+      "size_bytes": 287013,
+      "sha256": "5c73b65d0a5cc5dcd905b75a87086c37513ff0d023b02b381e729ab8a9541cb6"
+    },
+    {
+      "path": "Data/Argumentation/results.pkl",
+      "size_bytes": 642,
+      "sha256": "c871d46fec1cf41cf12e45d5061c84a2bcd846c4be24b396c95e8a98fe2ac0de"
+    },
+    {
+      "path": "Data/Argumentation/reviews_res.csv",
+      "size_bytes": 1657118,
+      "sha256": "e1d447e34ee3d66dab2b548f85a4b728e145e0aaf427ecffa53c612593e1a019"
+    },
+    {
       "path": "Data/Explainability/informativeness_counts.csv",
       "size_bytes": 122,
       "sha256": "5a0ca69b608cbd3f9fd4e99fa7f4763647764629b88d02cde9436fa99d9d8fd1"
@@ -529,6 +559,46 @@
       "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
       "source_path": "validation.py",
       "git_blob": "654ad93e7cdd102ad0486d417d7181afaecdbada"
+    },
+    {
+      "path": "Data/Argumentation/1_prods.pkl",
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "1_prods.pkl",
+      "git_blob": "e5fe865ddd8e1c5d30a666e907ee0c8ebd3bb5c0"
+    },
+    {
+      "path": "Data/Argumentation/1_prods_mc.pkl",
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "1_prods_mc.pkl",
+      "git_blob": "0812a1e75f2ea606d909b6bbf3e5973c4839bdaa"
+    },
+    {
+      "path": "Data/Argumentation/1_reviews.csv",
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "1_reviews.csv",
+      "git_blob": "1fd8b27130c18025e4cf922a996f584b1f0f85ce"
+    },
+    {
+      "path": "Data/Argumentation/results.pkl",
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "results.pkl",
+      "git_blob": "00edc29769ba30343e85e0358038615f6f78ad27"
+    },
+    {
+      "path": "Data/Argumentation/reviews_res.csv",
+      "repository": "davideceolin/FAReviews",
+      "revision": "c2439acc24b807a233e40b98dc1786a0d9745ede",
+      "source_path": "reviews_res.csv",
+      "git_blob": "2744eaa8005a29ac749652c7b85a473dbf2e2aa7"
+    },
+    {
+      "path": "Data/Argumentation/AMAZON_FASHION_5_SMALL.gz",
+      "git_blob": "857f03c6055765b2f44eadcd5aa195c8bb7e96e9",
+      "source": "Amazon Review Data (2018), Amazon Fashion subset"
     }
   ],
   "explainability_sources": {
